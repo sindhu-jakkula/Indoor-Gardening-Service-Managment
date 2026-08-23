@@ -1,0 +1,17 @@
+INDOOR GARDENING SERVICES MANAGEMENT (IGSM)
+Phase 1: Requirement Analysis & Planning
+
+1. Business Objectives:
+- Streamline indoor plant care service requests.
+- Track technician visits and maintenance schedules.
+- Automate task assignments to resolve issues faster.
+
+2. Functional Scope:
+- User service portal for logging plant care requests.
+- Technician dispatch and assignment dashboard.
+- Real-time status notifications and service reporting.
+
+3. User Roles:
+- End User (Submits service requests)
+- Field Technician (Handles plant care and maintenance)
+- System Administrator (Manages platform configurations)
